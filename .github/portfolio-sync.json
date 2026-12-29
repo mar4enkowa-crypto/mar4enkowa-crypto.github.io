@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "version": 2,
+  "files": {
+    "assets/education-diploma-info.jpg": "160aec2bca4ae8d57d3fd8305e8b73756c0363ea",
+    "assets/education-diploma-main.jpg": "4cf2457f2ff2b1f8074fa7856b09df54a773c2aa",
+    "assets/favicon.svg": "ff56ab2b5893a45b2175bce8a62a05836129830a",
+    "assets/forum-certificate.jpg": "9158ee9a2594420321626e42d0aef604695cf547",
+    "assets/hero-literature.jpg": "76fc230b39f8ee88b339ea921d89fe785e8f5cef",
+    "assets/stepik-lessons.jpg": "963ad7487d88d40cb4ee349f025b147f35ef0d0d",
+    "assets/teacher-language-certificate.jpg": "a298f0ec83ac67d4563977992489358b625e82d9",
+    "index.html": "62312dc789f3d7095e96759e9bf44458c4ec3d6f",
+    "script.js": "d8d90bcb649529fd7bc585f34c3c1b5c0f70d375",
+    "styles.css": "fab97a3db22fea9976001bd38b74e522f87eff67"
+  }
+}
